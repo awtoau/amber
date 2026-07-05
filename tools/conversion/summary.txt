@@ -1,0 +1,5 @@
+total_verilog=100
+module_files=82
+skipped=18
+module_filelist=tools/conversion/module_filelist.txt
+skip_list=tools/conversion/skipped_non_module_or_tb.txt
